@@ -1,0 +1,35 @@
+{
+  "_instructions": "OPTIONAL FILE. The site now reads the events BY ITSELF from Roblox (every game of the group), so you don't have to add events here anymore. Use this file only if you want: (1) to ADD things to a Roblox event -> same 'id' as the Roblox event (the number in roblox.com/events/ID) + the fields you want to add: tag, highlights, image, description, title, game; (2) to show an extra event that is not on Roblox -> new id + title, link, startTime, endTime (ISO 8601 UTC, e.g. 2026-09-20T18:00:00Z). If Roblox doesn't answer, the site shows the events of this file instead. You can also delete this file.",
+  "events": [
+    {
+      "id": "6683564777173811978",
+      "game": "Fragments of Time",
+      "tag": "??? EVENT",
+      "title": "Fragments of Time — Live Event",
+      "description": "event.exe (beta event)",
+      "highlights": [],
+      "image": "https://tr.rbxcdn.com/180DAY-9c72891a0a15e95affecf6cb386474a7/768/432/Image/Webp/noFilter",
+      "link": "https://www.roblox.com/events/6683564777173811978",
+      "startTime": "2026-09-12T00:00:00Z",
+      "endTime": "2026-12-12T23:59:59Z"
+    },
+    {
+      "id": "2797816338435932820",
+      "game": "DJ's Last Broadcast",
+      "tag": "FULL RELEASE SOON",
+      "title": "DJ's Last Broadcast — Live Event",
+      "description": "We're literally right at the finish line for DJ's Last Broadcast. Here's a quick look at what's actually dropping:",
+      "highlights": [
+        "Multiple Endings (TBC) — your choices genuinely matter. Find a way out or face the True Ending?",
+        "Complete Lore — hunt down the last glitchy notes and piece the truth together",
+        "The San Monument — a hidden tribute tucked inside a cave the DJ found so the town could honor him safely",
+        "Full Under Mansion — the expanded underground area, with a (TBC) new exit route by air ducts",
+        "Customizable Avatar (TBC) — style your detective with more accessories dropping over time"
+      ],
+      "image": "https://tr.rbxcdn.com/180DAY-990eeb7d609158b6fd68526910c33a0f/768/432/Image/Webp/noFilter",
+      "link": "https://www.roblox.com/events/2797816338435932820",
+      "startTime": "2027-01-25T00:00:00Z",
+      "endTime": "2027-01-30T23:59:59Z"
+    }
+  ]
+}
